@@ -177,7 +177,7 @@ export default function AdminReplyClient() {
             Owner Reply Assistant
           </h1>
           <p className="text-xs text-[#786c5e] dark:text-[#9e9487] mt-1 mb-5">
-            Enter admin password to access Vimal Changal Jewellers review reply generator.
+            Enter admin password to access Vimal Chhaganlal Jewellers review reply generator.
           </p>
 
           <form onSubmit={handleUnlock} className="space-y-3">
@@ -229,7 +229,7 @@ export default function AdminReplyClient() {
               Owner Review Reply Assistant
             </h1>
             <p className="text-xs text-[#786c5e] dark:text-[#9e9487]">
-              Vimal Changal Jewellers, Jaunpur
+              Vimal Chhaganlal Jewellers, Jaunpur
             </p>
           </div>
 

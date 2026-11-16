@@ -19,6 +19,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
         return {
             title: `${post.title} | VCJ Blog`,
             description: post.excerpt,
+            alternates: {
+                canonical: `https://vcjjewellers.com/blog/${slug}`,
+            },
             openGraph: {
                 type: 'article',
                 title: post.title,

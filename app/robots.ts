@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/_next/', '/admin/'],
+        disallow: ['/admin', '/api', '/_next/'],
       }
     ],
     sitemap: 'https://vcjjewellers.com/sitemap.xml',

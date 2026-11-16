@@ -8,6 +8,9 @@ import Link from 'next/link';
 export const metadata = {
     title: 'Jewellery Collection | VCJ Jewellers',
     description: 'Browse our exclusive collection of Gold, Diamond, and Silver jewellery including necklaces, rings, bangles and more.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/products',
+    },
 };
 
 export default async function ProductsPage({

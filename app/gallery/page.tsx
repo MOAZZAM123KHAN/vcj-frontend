@@ -11,6 +11,9 @@ import { Star, Quote, Heart, Play, Instagram, MessageCircle } from 'lucide-react
 export const metadata: Metadata = {
     title: 'Gallery & Client Stories | VCJ Jewellers',
     description: 'Experience our masterpieces as seen on Instagram and read the heartfelt stories from our cherished patrons.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/gallery',
+    },
 };
 
 export default async function GalleryPage() {

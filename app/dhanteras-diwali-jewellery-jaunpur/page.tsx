@@ -35,7 +35,7 @@ const GOOGLE_MAPS_EMBED_URL = `https://www.google.com/maps/embed?pb=!1m18!1m12!1
 export const metadata: Metadata = {
   title: 'Dhanteras & Diwali Jewellery in Jaunpur | VCJ Jewellers',
   description:
-    'Celebrate Dhanteras and Diwali in Jaunpur with VCJ Jewellers. Explore festive jewellery collections, making charge offers, live gold rate, and showroom timings at Nakhas.',
+    'Celebrate Dhanteras & Diwali in Jaunpur with VCJ Jewellers. Explore festive jewellery offers, live gold rates, and showroom timings at Nakhas.',
   keywords: [
     'Dhanteras jewellery Jaunpur',
     'Diwali jewellery Jaunpur',
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Dhanteras & Diwali Jewellery in Jaunpur | VCJ Jewellers',
     description:
-      'Celebrate Dhanteras and Diwali in Jaunpur with VCJ Jewellers. Explore festive jewellery collections, making charge offers, live gold rate, and showroom timings at Nakhas.',
+      'Celebrate Dhanteras & Diwali in Jaunpur with VCJ Jewellers. Explore festive jewellery offers, live gold rates, and showroom timings at Nakhas.',
     url: CANONICAL_URL,
     siteName: 'VCJ Jewellers',
     locale: 'en_IN',

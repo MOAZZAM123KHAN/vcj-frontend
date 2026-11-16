@@ -1,4 +1,4 @@
-// Built-in fallback review templates for Vimal Changal Jewellers, Jaunpur
+// Built-in fallback review templates for Vimal Chhaganlal Jewellers, Jaunpur
 // Used when API is unavailable, rate-limited, or loading fails.
 
 export type ReviewLang = 'hinglish' | 'hindi' | 'english';
@@ -27,10 +27,10 @@ interface TemplateCategory {
 export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
   hinglish: {
     general: [
-      "Jaunpur me shopping ka sabse achha anubhav raha. Vimal Changal Jewellers ka collection sach me lajawab hai aur sabhi log kaafi helpful hain. Aage bhi yahi aayenge ✨",
+      "Jaunpur me shopping ka sabse achha anubhav raha. Vimal Chhaganlal Jewellers ka collection sach me lajawab hai aur sabhi log kaafi helpful hain. Aage bhi yahi aayenge ✨",
       "Pehli baar yahan aaye the family ke sath. Ambience kaafi peaceful tha aur shopping ka experience smooth raha. Jaunpur ke trusted jeweller hain.",
       "Bahut hi badiya showroom hai. Ek hi jagah pe sari varieties dekhne ko mil gayi. Customer satisfaction ka pura dhyan rakhte hain.",
-      "Humare ghar ki saari kharidari hamesha se yahi se hoti hai. Vishwas aur shuddhata dono ka perfect combination hai Vimal Changal Jewellers me.",
+      "Humare ghar ki saari kharidari hamesha se yahi se hoti hai. Vishwas aur shuddhata dono ka perfect combination hai Vimal Chhaganlal Jewellers me.",
     ],
     design: [
       "Traditional aur modern designs ka collection kamaal ka hai. Humne jo jewellery chuni uski finishing bahut barik aur sundar hai. Jaunpur me aisi variety rare hai.",
@@ -44,7 +44,7 @@ export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
     ],
     purity: [
       "Hallmark certified jewellery lene ka sabse bharosemand sthan hai. Har piece par proper BIS hallmark aur billing ki clarity dekhkar pura vishwas hua.",
-      "Purity aur transparency ke mamle me Vimal Changal Jewellers 100% genuine hain. HUID code aur hallmark sab clearly explain kiya gaya.",
+      "Purity aur transparency ke mamle me Vimal Chhaganlal Jewellers 100% genuine hain. HUID code aur hallmark sab clearly explain kiya gaya.",
       "Gold ki shuddhata ko lekar bilkul tension free rahe. Jaunpur me honest jeweller dhundhna muskil tha par yahan aake tasalli mil gayi 👍",
     ],
     staff: [
@@ -65,7 +65,7 @@ export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
   },
   hindi: {
     general: [
-      "जौनपुर में विमल छांगल ज्वेलर्स से खरीदारी का अनुभव बहुत ही शानदार रहा। आभूषणों की गुणवत्ता और शोरूम का माहौल मन को छू लेने वाला है ✨",
+      "जौनपुर में विमल छगनलाल ज्वेलर्स से खरीदारी का अनुभव बहुत ही शानदार रहा। आभूषणों की गुणवत्ता और शोरूम का माहौल मन को छू लेने वाला है ✨",
       "परिवार के साथ खरीदारी करने आए थे। सभी को यहाँ का संग्रह बेहद पसंद आया। जौनपुर का सबसे भरोसेमंद और पुराना प्रतिष्ठान है।",
       "बहुत ही सुंदर और भव्य शोरूम है। यहाँ आकर खरीदारी करने में बहुत सहूलियत हुई। निश्चित रूप से हम दोबारा यहीं आएंगे।",
       "पीढ़ियों का विश्वास यहाँ साफ़ झलकता है। शुद्धता और सेवा दोनों में नंबर एक हैं। बहुत संतोषजनक खरीदारी रही।",
@@ -82,7 +82,7 @@ export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
     ],
     purity: [
       "हॉलमार्क और शुद्धता को लेकर यहाँ शत-प्रतिशत पारदर्शिता है। हर आभूषण पर बीआईएस हॉलमार्क की स्पष्ट मुहर और सही बिल मिला।",
-      "सोने की शुद्धता के मामले में विमल छांगल ज्वेलर्स पर आँख बंद करके भरोसा किया जा सकता है। ईमानदारी ही इनकी पहचान है 👍",
+      "सोने की शुद्धता के मामले में विमल छगनलाल ज्वेलर्स पर आँख बंद करके भरोसा किया जा सकता है। ईमानदारी ही इनकी पहचान है 👍",
       "गहनों की शुद्धता और सरकारी मानकों का पूरा पालन किया जाता है। जौनपुर में आभूषण खरीदने के लिए सबसे भरोसेमंद स्थान।",
     ],
     staff: [
@@ -103,7 +103,7 @@ export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
   },
   english: {
     general: [
-      "Had an outstanding shopping experience at Vimal Changal Jewellers in Jaunpur. The collection is breathtaking and the ambiance makes shopping truly delightful ✨",
+      "Had an outstanding shopping experience at Vimal Chhaganlal Jewellers in Jaunpur. The collection is breathtaking and the ambiance makes shopping truly delightful ✨",
       "One of the most trusted and prestigious jewellery stores in Jaunpur. Authentic quality and genuine care for customer satisfaction.",
       "Visiting here with family was a smooth and pleasant experience. Wide range of choices and prompt service. Highly recommended!",
       "Great experience from start to finish. Authentic craftsmanship and timeless pieces that won our trust completely.",
@@ -120,7 +120,7 @@ export const FALLBACK_REVIEWS: Record<ReviewLang, TemplateCategory> = {
     ],
     purity: [
       "Complete peace of mind regarding purity with 100% BIS hallmarking and transparent testing. Utmost honesty in business 👍",
-      "Vimal Changal Jewellers maintains high standards of gold purity and hallmarking. Every piece came with proper verification and authentic billing.",
+      "Vimal Chhaganlal Jewellers maintains high standards of gold purity and hallmarking. Every piece came with proper verification and authentic billing.",
       "Honest standards and certified hallmark jewellery make this the most trusted showroom in Jaunpur. Highly dependable.",
     ],
     staff: [

@@ -10,6 +10,9 @@ import Image from 'next/image';
 export const metadata: Metadata = {
     title: 'About Us - 4 Generations of Trust | VCJ Jewellers',
     description: 'Learn about Vimal Chhaganlal Jewellers (VCJ), a 65-year-old family legacy in Jaunpur offering pure gold, silver, and diamond jewellery.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/about',
+    },
 };
 
 
@@ -146,7 +149,7 @@ export default function AboutPage() {
                             </p>
                             <div className="w-24 h-px bg-yellow-500 mx-auto" />
                             <p className="text-base md:text-lg text-slate-600 leading-relaxed px-4">
-                                We invite you to experience the story, the service, and the sparkle that make VCJ more than just a jewelry brand.
+                                We invite you to experience the story, the service, and the sparkle that make VCJ more than just a jewelry brand. Visit our showroom at Sadbhavna Bridge Mod, Kachahari Road, Nakhas, Olandganj, Jaunpur.
                             </p>
                             <div className="pt-4 md:pt-8 w-full flex justify-center">
                                 <Link href="/contact" className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-slate-900 text-white px-8 py-4 rounded-full hover:bg-yellow-600 transition-colors shadow-lg">

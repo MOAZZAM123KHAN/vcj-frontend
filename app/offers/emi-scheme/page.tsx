@@ -7,6 +7,9 @@ import { Calculator, Calendar, PiggyBank } from 'lucide-react';
 export const metadata: Metadata = {
     title: '10+2 Gold Jewellery EMI Scheme | VCJ Jewellers',
     description: 'Plan your jewellery purchase smartly. Pay for 10 months and get 100% benefit on 11th and 12th month installments.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/offers/emi-scheme',
+    },
 };
 
 export default function EMISchemePage() {

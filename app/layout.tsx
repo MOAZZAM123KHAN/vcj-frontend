@@ -94,10 +94,7 @@ export const metadata: Metadata = {
     default: 'VCJ Jewellers – Best Jewellery Shop in Jaunpur Since 1960',
     template: '%s | VCJ Jewellers'
   },
-  description: 'VCJ Jewellers (Vimal Chhaganlal Jewellers) – Trusted jewellery shop in Jaunpur since 1960. Premium Gold, Silver, Diamond & Bridal Jewellery. Visit our showroom near Sadbhavna Bridge, Nakhas Jaunpur.',
-  alternates: {
-    canonical: '/',
-  },
+  description: 'VCJ Jewellers – Trusted jewellery shop in Jaunpur since 1960. Pure Gold, Diamond & Bridal Jewellery. Visit our showroom at Sadbhavna Bridge Mod, Nakhas.',
   openGraph: {
     type: 'website',
     locale: 'en_IN',
@@ -130,9 +127,6 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
-  },
-  verification: {
-    google: 'PASTE_GSC_CODE_HERE',
   },
 }
 

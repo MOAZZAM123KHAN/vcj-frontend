@@ -284,7 +284,7 @@ export default function ReviewClient() {
           </div>
 
           <h1 className="font-serif text-2xl sm:text-3xl font-bold tracking-tight text-[#1c1917] dark:text-[#f8f5ee] leading-tight">
-            Vimal Changal Jewellers
+            Vimal Chhaganlal Jewellers
           </h1>
 
           <div className="flex items-center justify-center gap-1 text-xs text-[#786c5e] dark:text-[#a89d8f] mt-1">

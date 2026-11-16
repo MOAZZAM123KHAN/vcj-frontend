@@ -4,7 +4,7 @@ export const BUSINESS_INFO = {
     description: "Jaunpur's most trusted jewellery store since 1960. Offering Gold, Silver, Diamond, Kundan, and Polki jewellery with 100% buyback guarantee, free testing, and lifetime free repair.",
     foundingDate: "1960",
     address: {
-        streetAddress: "Sadbhawana Pul Mod, Olandganj, Kachahari Road, Nakhas",
+        streetAddress: "Sadbhavna Bridge Mod, Kachahari Road, Nakhas, Olandganj, Jaunpur",
         addressLocality: "Jaunpur",
         addressRegion: "Uttar Pradesh",
         postalCode: "222002",

@@ -3,7 +3,7 @@ import AdminReplyClient from './AdminReplyClient';
 
 export const metadata: Metadata = {
   title: 'Owner Reply Assistant | VCJ Jewellers Jaunpur',
-  description: 'AI helper for Vimal Changal Jewellers to craft warm, professional Google review replies.',
+  description: 'AI helper for Vimal Chhaganlal Jewellers to craft warm, professional Google review replies.',
   robots: {
     index: false,
     follow: false,

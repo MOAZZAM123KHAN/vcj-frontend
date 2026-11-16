@@ -35,16 +35,20 @@ export function Header() {
         { name: 'Bridal Jewellery', link: '/bridal-jewellery-jaunpur' },
         { name: 'Diamond Jewellery', link: '/diamond-jewellery-jaunpur' },
         { name: 'Gold Rate', link: '/gold-rate-jaunpur' },
+        { name: 'Near Me', link: '/jewellery-shop-near-me-jaunpur' },
+        { name: 'Blog', link: '/blog' },
         { name: 'Gallery', link: '/gallery' },
         { name: 'About VCJ', link: '/about' }
     ];
 
     const mobileNavItems = [
         { name: 'Home', link: '/' },
+        { name: 'Near Me', link: '/jewellery-shop-near-me-jaunpur' },
         { name: 'Gold Jewellery', link: '/gold-jewellery-jaunpur' },
         { name: 'Bridal Jewellery', link: '/bridal-jewellery-jaunpur' },
         { name: 'Diamond Jewellery', link: '/diamond-jewellery-jaunpur' },
         { name: 'Gold Rate', link: '/gold-rate-jaunpur' },
+        { name: 'Blog', link: '/blog' },
         { name: 'Gallery', link: '/gallery' },
         { name: 'About VCJ', link: '/about' },
         { name: 'Contact Us', link: '/contact' }

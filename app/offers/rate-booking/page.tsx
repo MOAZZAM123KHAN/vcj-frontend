@@ -8,7 +8,10 @@ import { RateBookingForm } from '@/components/RateBookingForm';
 
 export const metadata: Metadata = {
     title: 'Gold Rate Booking Offer | Lock Today\'s Rate | VCJ Jewellers',
-    description: 'Book gold at today\'s rate and stay protected from price hikes. If rate goes down, you pay the lower rate. Best gold purchase plan in Jaunpur.',
+    description: 'Book gold at today\'s rate and stay protected from price hikes. If rate goes down, you pay the lower rate.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/offers/rate-booking',
+    },
 };
 
 export default function RateBookingPage() {

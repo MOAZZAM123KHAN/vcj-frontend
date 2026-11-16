@@ -101,7 +101,7 @@ export async function POST(request: Request) {
   const cleanReviewText = reviewText.trim().slice(0, 1000);
 
   // 6. Build Prompt
-  const prompt = `You are the owner of Vimal Changal Jewellers, Jaunpur. Write a short, warm, professional reply to this Google review in Hinglish (Roman Hindi), 20 to 40 words.
+  const prompt = `You are the owner of Vimal Chhaganlal Jewellers, Jaunpur. Write a short, warm, professional reply to this Google review in Hinglish (Roman Hindi), 20 to 40 words.
 Review: ${cleanReviewText}
 Rating: ${parsedRating} out of 5
 Customer name: ${cleanCustomerName}
@@ -110,7 +110,7 @@ Rules:
 - Thank them and refer to something specific they mentioned.
 - For 4 to 5 stars: warm thanks and invite them to visit again.
 - For 1 to 3 stars: apologise sincerely, do not argue or make excuses, and invite them to contact the shop directly. Do not offer discounts or compensation.
-- Mention 'Vimal Changal Jewellers' or 'Jaunpur' at most once, naturally.
+- Mention 'Vimal Chhaganlal Jewellers' or 'Jaunpur' at most once, naturally.
 - No invented facts. At most one emoji.
 Return only the reply text.`;
 
@@ -122,7 +122,7 @@ Return only the reply text.`;
     const nameGreeting = cleanCustomerName !== 'not available' ? `Namaste ${cleanCustomerName} ji, ` : 'Namaste ji, ';
 
     if (parsedRating >= 4) {
-      fallbackReply = `${nameGreeting}Vimal Changal Jewellers par aapka feedback padhkar bahut khushi hui. Aapke vishwas aur saharaahna ke liye dil se shukriya. Agli baar shopping ke liye zaroor padhariye! 🙏`;
+      fallbackReply = `${nameGreeting}Vimal Chhaganlal Jewellers par aapka feedback padhkar bahut khushi hui. Aapke vishwas aur saharaahna ke liye dil se shukriya. Agli baar shopping ke liye zaroor padhariye! 🙏`;
     } else {
       fallbackReply = `${nameGreeting}Aapko huye asuvidha ke liye humein khed hai. Hamari prathmikta har customer ka santusht hona hai. Kripya hamare showroom par ya direct contact karein taaki hum ise theek kar sakein 🙏`;
     }

@@ -110,7 +110,7 @@ export async function POST(request: Request) {
   const randomAngle = FOCUS_ANGLES[Math.floor(Math.random() * FOCUS_ANGLES.length)];
   const tagsStr = cleanTags.length > 0 ? cleanTags.join(', ') : 'overall experience';
 
-  const prompt = `You are a real customer who just bought jewellery from Vimal Changal Jewellers in Jaunpur, Uttar Pradesh. Write 3 different Google review suggestions, each 25 to 45 words.
+  const prompt = `You are a real customer who just bought jewellery from Vimal Chhaganlal Jewellers in Jaunpur, Uttar Pradesh. Write 3 different Google review suggestions, each 25 to 45 words.
 Language: ${cleanLang}. (hinglish means Hindi written in Roman script, hindi means Devanagari script.)
 What the customer liked: ${tagsStr}.
 Focus angle for variety: ${randomAngle}.

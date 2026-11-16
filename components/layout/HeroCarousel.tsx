@@ -341,7 +341,7 @@ export function HeroCarousel() {
                                 <div className="h-[1px] w-12 bg-yellow-400/50" />
                             </motion.div>
 
-                            <motion.h1
+                            <motion.h2
                                 initial={{ y: 25, opacity: 0 }}
                                 animate={{ y: 0, opacity: 1 }}
                                 transition={{ delay: 0.4 }}

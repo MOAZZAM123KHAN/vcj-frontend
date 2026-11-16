@@ -31,6 +31,8 @@ export function Footer() {
                         <h4 className="font-serif text-xl font-bold text-white mb-8">The Experience</h4>
                         <ul className="space-y-4 text-[11px] font-bold tracking-widest uppercase text-slate-500">
                             <li><Link href="/products" className="hover:text-yellow-600 transition-colors">Collections</Link></li>
+                            <li><Link href="/jewellery-shop-near-me-jaunpur" className="hover:text-yellow-600 transition-colors">Showroom Near Me</Link></li>
+                            <li><Link href="/blog" className="hover:text-yellow-600 transition-colors">Jewellery Blog</Link></li>
                             <li><Link href="/offers/rate-booking" className="hover:text-yellow-600 transition-colors">Price Booking</Link></li>
                             <li><Link href="/offers/emi-scheme" className="hover:text-yellow-600 transition-colors">Savings Schemes</Link></li>
                             <li><Link href="/gallery" className="hover:text-yellow-600 transition-colors">Curated Lookbook</Link></li>
@@ -67,7 +69,7 @@ export function Footer() {
                         <ul className="space-y-6 text-sm font-light text-slate-400">
                             <li className="flex flex-col md:flex-row gap-4 items-center md:items-start">
                                 <MapPin className="text-yellow-600 shrink-0" size={20} strokeWidth={1.5} />
-                                <span className="leading-relaxed">{BUSINESS_INFO.address.streetAddress}, <br /> {BUSINESS_INFO.address.addressLocality}, Jaunpur</span>
+                                <span className="leading-relaxed">{BUSINESS_INFO.address.streetAddress}</span>
                             </li>
                             <li className="flex flex-col md:flex-row gap-4 items-center md:items-start">
                                 <Phone className="text-yellow-600 shrink-0" size={20} strokeWidth={1.5} />
@@ -85,11 +87,6 @@ export function Footer() {
                     <p className="text-[10px] font-bold tracking-[0.2em] uppercase text-slate-600">
                         © {new Date().getFullYear()} {BUSINESS_INFO.name}. Crafted for Generations.
                     </p>
-                    <div className="flex gap-8 text-[10px] font-bold tracking-[0.1em] uppercase text-slate-600">
-                        <Link href="/privacy" className="hover:text-white transition-colors">Privacy</Link>
-                        <Link href="/terms" className="hover:text-white transition-colors">Terms</Link>
-                        <Link href="/sitemap" className="hover:text-white transition-colors">Sitemap</Link>
-                    </div>
                 </div>
             </div>
         </footer>

@@ -9,6 +9,9 @@ import { Calendar, User } from 'lucide-react';
 export const metadata: Metadata = {
     title: 'Jewellery Tips & Trends Blog | VCJ Jewellers Jaunpur',
     description: 'Read the latest trends in jewellery, care tips, and exclusive offers from VCJ Jewellers Jaunpur.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/blog',
+    },
 };
 
 export default async function BlogListingPage() {

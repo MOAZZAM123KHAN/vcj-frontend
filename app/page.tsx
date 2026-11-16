@@ -14,6 +14,13 @@ import { FloatingButtons } from '@/components/home/FloatingButtons';
 import TrustBar from "@/components/TrustBar";
 import { HomeGoldRateSection } from '@/components/home/HomeGoldRateSection';
 import { TrustLegacySection } from '@/components/home/TrustLegacySection';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: 'https://vcjjewellers.com',
+  },
+};
 
 
 export default async function Home() {
@@ -26,6 +33,7 @@ export default async function Home() {
       <JsonLd data={orgSchema} />
       <Header />
       <main className="flex-1">
+        <h1 className="sr-only">Jewellery Shop in Jaunpur: BIS Hallmarked Gold, Diamond &amp; Silver | VCJ Jewellers</h1>
         <HeroCarousel />
 
 

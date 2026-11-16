@@ -173,7 +173,7 @@ function Content({ product, hasDiscount, displayImage }: { product: any, hasDisc
                             <div className="aspect-[1/1] relative overflow-hidden bg-slate-50 border border-slate-100 group">
                                 <Image
                                     src={displayImage}
-                                    alt={product.name}
+                                    alt={`${product.name} - VCJ Jewellers Jaunpur`}
                                     fill
                                     unoptimized
                                     className="object-cover group-hover:scale-110 transition-transform duration-1000 ease-out"
@@ -191,7 +191,7 @@ function Content({ product, hasDiscount, displayImage }: { product: any, hasDisc
                             <div className="grid grid-cols-4 gap-4">
                                 {(product.imageUrls || []).map((img: string, idx: number) => (
                                     <div key={idx} className={`aspect-square relative overflow-hidden border ${idx === 0 ? 'border-yellow-600' : 'border-slate-100'} bg-slate-50 cursor-pointer`}>
-                                        <Image src={img} alt={`${product.name} detail view`} fill unoptimized className="object-cover hover:scale-110 transition-transform duration-500" />
+                                        <Image src={img} alt={`${product.name} detail view - VCJ Jewellers Jaunpur`} fill unoptimized className="object-cover hover:scale-110 transition-transform duration-500" />
                                     </div>
                                 ))}
                             </div>

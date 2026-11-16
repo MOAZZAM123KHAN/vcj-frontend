@@ -9,7 +9,10 @@ import { ContactForm } from '@/components/ContactForm';
 
 export const metadata: Metadata = {
     title: 'Contact VCJ Jewellers | Jaunpur',
-    description: 'Visit Vimal Chhaganlal Jewellers in Nakhas, Jaunpur. Call us at 6390901876 for pure gold jewellery enquiries.',
+    description: 'Visit Vimal Chhaganlal Jewellers in Nakhas, Jaunpur. Call us at +91 63909 01876 for pure gold jewellery enquiries.',
+    alternates: {
+        canonical: 'https://vcjjewellers.com/contact',
+    },
 };
 
 export default function ContactPage() {

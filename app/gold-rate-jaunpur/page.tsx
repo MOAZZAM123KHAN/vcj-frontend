@@ -781,10 +781,10 @@ import {
 import { getGoldRate } from '@/services/gold-rate.service';
 
 export const metadata: Metadata = {
-  title: 'Gold Rate Today in Jaunpur – Live 22kt & 24kt Price | VCJ Jewellers',
+  title: 'Gold Rate Today in Jaunpur: 22k & 24k Price | VCJ Jewellers',
 
   description:
-    "Check today's gold rate in Jaunpur. Live 22 carat & 24 carat gold price per gram and per tola updated daily by VCJ Jewellers – Jaunpur's trusted jeweller since 1960.",
+    "Check today's gold rate in Jaunpur. Live 22k & 24k gold price per gram and tola updated daily by VCJ Jewellers – Jaunpur's trusted jeweller since 1960.",
 
   alternates: {
     canonical: 'https://vcjjewellers.com/gold-rate-jaunpur',
@@ -792,10 +792,10 @@ export const metadata: Metadata = {
 
   openGraph: {
     title:
-      'Gold Rate Today in Jaunpur – Live 22kt & 24kt Price | VCJ Jewellers',
+      'Gold Rate Today in Jaunpur: 22k & 24k Price | VCJ Jewellers',
 
     description:
-      "Check today's gold rate in Jaunpur. Live 22 carat & 24 carat gold price per gram and per tola updated daily by VCJ Jewellers – Jaunpur's trusted jeweller since 1960.",
+      "Check today's gold rate in Jaunpur. Live 22k & 24k gold price per gram and tola updated daily by VCJ Jewellers – Jaunpur's trusted jeweller since 1960.",
 
     url: 'https://vcjjewellers.com/gold-rate-jaunpur',
 
