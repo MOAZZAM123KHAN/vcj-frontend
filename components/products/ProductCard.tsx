@@ -1,5 +1,6 @@
 'use client';
 
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { IProduct } from '@/interfaces';
@@ -9,7 +10,20 @@ import { Heart, Star } from 'lucide-react';
 export function ProductCard({ product }: { product: IProduct }) {
     const hasDiscount = (product.offer ?? 0) > 0;
     const slug = product.slug || product.name.toLowerCase().replace(/\s+/g, '-');
-    const imageUrl = (product.imageUrls && product.imageUrls.length > 0) ? product.imageUrls[0] : '/images/placeholder-jewellery.jpg';
+    
+    const p = product as any;
+    const resolvedUrl =
+        (Array.isArray(p.imageUrls) && p.imageUrls.length > 0 && p.imageUrls[0]) ||
+        p.imageUrl ||
+        (Array.isArray(p.images) && p.images.length > 0 && p.images[0]) ||
+        p.image ||
+        '/images/placeholder-jewellery.jpg';
+
+    const [imgSrc, setImgSrc] = useState<string>(resolvedUrl);
+
+    useEffect(() => {
+        setImgSrc(resolvedUrl);
+    }, [resolvedUrl]);
 
     return (
         <Link href={`/products/${slug}`} className="block group h-full">
@@ -17,12 +31,14 @@ export function ProductCard({ product }: { product: IProduct }) {
                 {/* Image Area - More focused */}
                 <div className="aspect-[1/1] relative overflow-hidden bg-slate-50 border border-slate-100">
                     <Image
-                        src={imageUrl}
+                        src={imgSrc}
                         alt={product.name}
                         fill
+                        unoptimized
                         loading="lazy"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
                         className="object-cover group-hover:scale-105 transition-transform duration-1000 ease-out"
+                        onError={() => setImgSrc('/images/placeholder-jewellery.jpg')}
                     />
 
                     {/* Minimalist Badges */}

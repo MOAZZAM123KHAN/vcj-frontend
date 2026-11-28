@@ -26,7 +26,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         const url = `https://vcjjewellers.com/products/${slug}`;
         const title = `${product.name} | VCJ Jewellers Jaunpur`;
         const description = product.description || `Buy ${product.name} at VCJ Jewellers. Premium ${product.material} jewellery available at our Nakhas, Jaunpur showroom.`;
-        const image = product.imageUrls?.[0] || '/images/og-jewellery.jpg';
+        const p = product as any;
+        const image =
+            (Array.isArray(product.imageUrls) && product.imageUrls.length > 0 && product.imageUrls[0]) ||
+            p.imageUrl ||
+            (Array.isArray(p.images) && p.images.length > 0 && p.images[0]) ||
+            p.image ||
+            '/images/og-jewellery.jpg';
 
         return {
             title,
@@ -68,7 +74,13 @@ export default async function ProductDetailPage({ params }: Props) {
     }
 
     const hasDiscount = !!(product.offer && product.offer > 0);
-    const displayImage = product.imageUrls?.[0] || '';
+    const p = product as any;
+    const displayImage =
+        (Array.isArray(p.imageUrls) && p.imageUrls.length > 0 && p.imageUrls[0]) ||
+        p.imageUrl ||
+        (Array.isArray(p.images) && p.images.length > 0 && p.images[0]) ||
+        p.image ||
+        '/images/placeholder-jewellery.jpg';
 
     return (
         <Content product={product} hasDiscount={hasDiscount} displayImage={displayImage} />
@@ -189,7 +201,16 @@ function Content({ product, hasDiscount, displayImage }: { product: any, hasDisc
                             </div>
 
                             <div className="grid grid-cols-4 gap-4">
-                                {(product.imageUrls || []).map((img: string, idx: number) => (
+                                {((Array.isArray(product.imageUrls) && product.imageUrls.length > 0)
+                                    ? product.imageUrls
+                                    : (Array.isArray((product as any).images) && (product as any).images.length > 0)
+                                        ? (product as any).images
+                                        : (product as any).imageUrl
+                                            ? [(product as any).imageUrl]
+                                            : (product as any).image
+                                                ? [(product as any).image]
+                                                : [displayImage]
+                                ).map((img: string, idx: number) => (
                                     <div key={idx} className={`aspect-square relative overflow-hidden border ${idx === 0 ? 'border-yellow-600' : 'border-slate-100'} bg-slate-50 cursor-pointer`}>
                                         <Image src={img} alt={`${product.name} detail view - VCJ Jewellers Jaunpur`} fill unoptimized className="object-cover hover:scale-110 transition-transform duration-500" />
                                     </div>
